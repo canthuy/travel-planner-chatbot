@@ -178,6 +178,12 @@ result = agent_executor.invoke({"input": "Tính 25 * 4 + 10"})
 ```
 
 **LangGraph Flows:**
+LangGraph sử dụng mô hình đồ thị (graph) để điều khiển luồng thực thi của một hệ thống AI/agent.
+
+Mỗi node (nút): đại diện cho một tác vụ (ví dụ: gọi LLM, gọi tool, xử lý dữ liệu, check điều kiện…).
+
+Mỗi edge (cạnh): xác định chuyển tiếp (transition) từ node này sang node khác, thường dựa trên kết quả hoặc trạng thái.
+
 
 - **Cấu trúc**: Graph-based, có thể song song và phức tạp
 - **Quản lý trạng thái**: Mạnh mẽ, state được share giữa các nodes
